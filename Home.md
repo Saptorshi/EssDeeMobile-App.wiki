@@ -1,3 +1,3 @@
 Welcome to the EssDeeMobile-App wiki!
 
-![Splash Screen](https://drive.google.com/open?id=0ByA4yQUs0l9EUTZpTWFkQkJKczQ)
+![Splash Screen](https://drive.google.com/file/d/0ByA4yQUs0l9EUTZpTWFkQkJKczQ/view?usp=sharing)
